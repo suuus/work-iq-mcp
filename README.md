@@ -111,7 +111,7 @@ Or add it as an MCP server in your coding agent or IDE:
 
 | Option | Description | Default |
 |--------|-------------|---------|
-| `-t, --tenant-id <tenant-id>` | The Entra tenant ID to use for authentication | `common` |
+| `-t, --tenant-id <tenant-domain>` | The Entra tenant domain to use for authentication | `common` |
 | `--version` | Show version information | |
 | `-?, -h, --help` | Show help and usage information | |
 
@@ -134,7 +134,7 @@ workiq ask
 workiq ask -q "What meetings do I have tomorrow?"
 
 # Use a specific tenant
-workiq ask -t "your-tenant-id" -q "Show my emails"
+workiq -t "your-tenant-id" ask -q "Show my emails"
 
 # Start MCP server
 workiq mcp
